@@ -1,0 +1,2 @@
+# HMAC-SHA256-WebAPI
+HMAC-SHA256署名を用いたWebAPIのサンプル。
